@@ -9,8 +9,8 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
 - **Total Months:** `76` months
-- **Total Candles:** `3,258,346` 1-minute candles
-- **Historical Range:** `2020-09-22 06:30:00` to `2026-12-05 23:59:00` (UTC)
+- **Total Candles:** `3,271,306` 1-minute candles
+- **Historical Range:** `2020-09-22 06:30:00` to `2026-12-12 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
